@@ -1,0 +1,250 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Bhaichara On Top</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    overflow: hidden;
+    font-family: 'Arial', sans-serif;
+}
+
+@keyframes neonGradient {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+@keyframes fadeOut {
+    from { opacity: 1; }
+    to { opacity: 0; visibility: hidden; }
+}
+
+@keyframes pulseZoom {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+@keyframes discoText {
+    0% { color: magenta; }
+    25% { color: cyan; }
+    50% { color: yellow; }
+    75% { color: hotpink; }
+    100% { color: magenta; }
+}
+
+#landing {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(45deg, #ff00cc, #00ccff, #6600ff);
+    background-size: 300% 300%;
+    animation: neonGradient 6s infinite linear, pulseZoom 6s infinite;
+    position: absolute;
+    width: 100%;
+    z-index: 10;
+}
+
+#landing h1 {
+    font-size: 2.2rem;
+    color: white;
+    text-shadow: 0 0 10px #fff;
+    padding: 0 20px;
+}
+
+#revealBtn {
+    margin-top: 25px;
+    padding: 15px 35px;
+    border: none;
+    border-radius: 30px;
+    font-size: 1.2rem;
+    background: #00ffee;
+    color: #000;
+    cursor: pointer;
+    box-shadow: 0 0 15px #00ffee;
+    transition: 0.3s;
+}
+#revealBtn:hover {
+    transform: scale(1.1);
+}
+
+#main {
+    height: 100vh;
+    width: 100%;
+    position: absolute;
+    top: 0; left: 0;
+
+    background: linear-gradient(135deg, #14002e, #001233);
+    background-size: 400% 400%;
+    animation: neonGradient 10s infinite linear;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+
+    padding-top: 20px;
+    opacity: 0;
+    transition: opacity 1.5s ease;
+}
+
+#title {
+    font-size: 2.4rem;
+    font-weight: bold;
+    text-align: center;
+    animation: discoText 3s infinite, pulseZoom 4s infinite;
+    text-shadow: 0 0 20px magenta, 0 0 30px cyan;
+    padding: 10px 20px;
+    background: linear-gradient(45deg, magenta, cyan);
+    border-radius: 10px;
+}
+
+#bhaicharaGif {
+    width: 80%;
+    max-width: 450px;
+    border-radius: 15px;
+    margin-top: 10px;
+    animation: pulseZoom 5s infinite;
+    box-shadow: 0 0 40px magenta, 0 0 40px cyan;
+}
+
+#greet {
+    margin-top: 10px;
+    font-size: 1.4rem;
+    text-align: center;
+    color: #fff;
+    text-shadow: 0 0 12px cyan;
+    animation: discoText 5s infinite;
+}
+
+#name {
+    font-size: 1.6rem;
+    font-weight: bold;
+    animation: pulseZoom 3s infinite, discoText 2.5s infinite;
+}
+
+input, textarea {
+    width: 80%;
+    max-width: 330px;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 10px;
+    border: 2px solid #0ff;
+    background: #0008;
+    color: #fff;
+    outline: none;
+    font-size: 1rem;
+}
+
+.gift-button {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 25px;
+    background: #ff0099;
+    color: white;
+    border-radius: 25px;
+    text-decoration: none;
+    font-size: 1.1rem;
+    box-shadow: 0 0 20px #ff00cc;
+    animation: pulseZoom 4s infinite;
+}
+
+#shareBtn {
+    margin-top: 12px;
+    padding: 12px 25px;
+    border-radius: 25px;
+    background: #25d366;
+    color: white;
+    border: none;
+    font-size: 1.1rem;
+    box-shadow: 0 0 15px #25d366;
+    cursor: pointer;
+}
+</style>
+</head>
+<body>
+
+<div id="landing">
+    <h1>Bhaichara On Top message waiting for you</h1>
+    <button id="revealBtn">Click to Reveal</button>
+</div>
+
+<div id="main">
+    <div id="title">🌟 BHAICHARA ON TOP 🌟</div>
+
+    <img id="7" src="7.gif">
+
+    <div id="greet">
+        <span id="name">Someone</span> ki taraf se:<br>
+        <span id="msg">share kar bhadya</span>
+    </div>
+
+    <input id="nameInput" placeholder="Enter your name">
+    <textarea id="msgInput" placeholder="Type your message"></textarea>
+
+    <a href="YOUR_AFFILIATE_LINK" target="_blank" class="gift-button">🎁 Special Gifts 🎁 👇</a>
+
+    <button id="shareBtn">🟢 Share on WhatsApp</button>
+
+    <!-- 🔥 YOUR AD BLOCK BELOW 🔥 -->
+    <div style="width:100%; text-align:center; margin-top:20px;">
+        <script type="text/javascript">
+            atOptions = {
+                'key' : '1f92f4928c2c648b9c29ab160a994896',
+                'format' : 'iframe',
+                'height' : 50,
+                'width' : 320,
+                'params' : {}
+            };
+        </script>
+        <script type="text/javascript" src="//www.highperformanceformat.com/1f92f4928c2c648b9c29ab160a994896/invoke.js"></script>
+    </div>
+
+</div>
+
+<audio id="bgm" src="3.mp3" loop></audio>
+
+<script>
+function getParam(n) {
+    return new URLSearchParams(window.location.search).get(n);
+}
+
+let pname = getParam("name") || "Someone";
+let pmsg = getParam("msg") || "share kar bhadya";
+
+document.getElementById("name").innerText = pname;
+document.getElementById("msg").innerText = pmsg;
+
+document.getElementById("revealBtn").addEventListener("click", () => {
+    document.getElementById("bgm").play();
+    const landing = document.getElementById("landing");
+    landing.style.animation = "fadeOut 1.2s forwards";
+
+    setTimeout(() => {
+        document.getElementById("main").style.opacity = "1";
+    }, 1000);
+});
+
+document.getElementById("shareBtn").onclick = function () {
+    let n = document.getElementById("nameInput").value || pname;
+    let m = document.getElementById("msgInput").value || pmsg;
+
+    let url = `${location.origin}${location.pathname}?name=${encodeURIComponent(n)}&msg=${encodeURIComponent(m)}`;
+    let text = `${n} ki taraf se: ${m}\n${url}`;
+
+    window.open("https://wa.me/?text=" + encodeURIComponent(text), "_blank");
+};
+</script>
+
+</body>
+</html>
